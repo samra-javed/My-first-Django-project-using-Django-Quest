@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ task.title }}</title>
+</head>
+<body>
+
+    <p>
+        <a href="{% url 'task_list' %}">← Back to all tasks</a>
+    </p>
+
+    <article>
+        <h1>{{ task.title }}</h1>
+
+        <p>
+            Created: {{ task.created_at|date:"F j, Y, H:i" }}
+        </p>
+
+        <p>{{ task.description }}</p>
+    </article>
+
+</body>
+</html>
