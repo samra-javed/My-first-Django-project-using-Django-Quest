@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Tasks</title>
+</head>
+<body>
+    <h1>My Tasks</h1>
+
+    {% if tasks %}
+        {% for task in tasks %}
+            <h2>{{ task.title }}</h2>
+            <p>{{ task.description }}</p>
+            <p>Created: {{ task.created_at }}</p>
+            <hr>
+        {% endfor %}
+    {% else %}
+        <p>No tasks found.</p>
+    {% endif %}
+
+</body>
+</html>
